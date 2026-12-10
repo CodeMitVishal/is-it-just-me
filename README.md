@@ -139,3 +139,6 @@ Nothing else is needed: no Actions, no server, no tokens.
 ## Credits and license
 
 Code: [MIT](LICENSE). Fonts: Inter, Atkinson Hyperlegible Next, Nunito and Noto Sans Devanagari ([SIL OFL](web/fonts/OFL.txt)). Logos are trademarks of their owners, and the project isn't affiliated with any company shown.
+
+
+_Last checked: 10 December 2026_
